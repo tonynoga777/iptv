@@ -9329,6 +9329,14 @@ http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/737847.ts
 http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/737846.ts
 #EXTINF:-1 tvg-id="737845" tvg-name="IT| MOTOGP ON BOARD 3" group-title="ITALY | F1 | MOTOGP" tvg-logo="http://103.176.90.118/picons/logos/motogp.png",IT| MOTOGP ON BOARD 3
 http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/737845.ts
+#EXTINF:-1 tvg-id="2178079" tvg-name="ALB| BIG BROTHER VIP KOSOVA 1" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 1
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/2178079.ts
+#EXTINF:-1 tvg-id="2178080" tvg-name="ALB| BIG BROTHER VIP KOSOVA 2" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 2
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/2178080.ts
+#EXTINF:-1 tvg-id="2178081" tvg-name="ALB| BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/2178081.ts
+#EXTINF:-1 tvg-id="2178082" tvg-name="ALB| BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/2178082.ts
 #EXTINF:-1 tvg-id="TopChannel.al" tvg-name="ALB| TOP CHANNEL 4K" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116369.png",ALB| TOP CHANNEL 4K
 http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116369.ts
 #EXTINF:-1 tvg-id="TopChannel.al" tvg-name="ALB| TOP CHANNEL HD" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116177.png",ALB| TOP CHANNEL HD
