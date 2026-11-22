@@ -1,0 +1,85 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="SuperSportKosova1.al" tvg-name="SUPER SPORT 1 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116330.png",SUPER SPORT 1 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116330.ts
+#EXTINF:-1 tvg-id="315174" tvg-name="SUPER SPORT 1 4K HEVC [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/315174.png",SUPER SPORT 1 4K HEVC [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/315174.ts
+#EXTINF:-1 tvg-id="SuperSportKosova1.al" tvg-name="SUPER SPORT 1 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116248.png",SUPER SPORT 1 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116248.ts
+#EXTINF:-1 tvg-id="SuperSportKosova2.al" tvg-name="SUPER SPORT 2 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116331.png",SUPER SPORT 2 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116331.ts
+#EXTINF:-1 tvg-id="SuperSport2.al" tvg-name="SUPER SPORT 2 4K HEVC [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/315173.png",SUPER SPORT 2 4K HEVC [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/315173.ts
+#EXTINF:-1 tvg-id="SuperSport2.al" tvg-name="SUPER SPORT 2 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116249.png",SUPER SPORT 2 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116249.ts
+#EXTINF:-1 tvg-id="SuperSportKosova3.al" tvg-name="SUPER SPORT 3 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116332.png",SUPER SPORT 3 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116332.ts
+#EXTINF:-1 tvg-id="SuperSport3.al" tvg-name="SUPER SPORT 3 4K HEVC [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/315172.png",SUPER SPORT 3 4K HEVC [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/315172.ts
+#EXTINF:-1 tvg-id="SuperSport3.al" tvg-name="SUPER SPORT 3 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116250.png",SUPER SPORT 3 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116250.ts
+#EXTINF:-1 tvg-id="116333" tvg-name="SUPER SPORT 4 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116333.png",SUPER SPORT 4 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116333.ts
+#EXTINF:-1 tvg-id="SuperSport4.al" tvg-name="SUPER SPORT4 4K HEVC [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/315171.png",SUPER SPORT4 4K HEVC [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/315171.ts
+#EXTINF:-1 tvg-id="SuperSport4.al" tvg-name="SUPER SPORT 4 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116251.png",SUPER SPORT 4 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116251.ts
+#EXTINF:-1 tvg-id="116334" tvg-name="SUPER SPORT 5 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116334.png",SUPER SPORT 5 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116334.ts
+#EXTINF:-1 tvg-id="315170" tvg-name="SUPER SPORT 5 4K HEVC [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/315170.png",SUPER SPORT 5 4K HEVC [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/315170.ts
+#EXTINF:-1 tvg-id="SuperSport5.al" tvg-name="SUPER SPORT 5 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116252.png",SUPER SPORT 5 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116252.ts
+#EXTINF:-1 tvg-id="116335" tvg-name="SUPER SPORT 6 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://103.176.90.118/picons/logos/logos/SUPER-SPORT-6.png",SUPER SPORT 6 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116335.ts
+#EXTINF:-1 tvg-id="315169" tvg-name="SUPER SPORT6 4K HEVC [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://103.176.90.118/picons/logos/logos/SUPER-SPORT-6.png",SUPER SPORT6 4K HEVC [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/315169.ts
+#EXTINF:-1 tvg-id="116253" tvg-name="SUPER SPORT 6 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://103.176.90.118/picons/logos/logos/SUPER-SPORT-6.png",SUPER SPORT 6 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116253.ts
+#EXTINF:-1 tvg-id="116336" tvg-name="SUPER SPORT 7 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://103.176.90.118/picons/logos/logos/SUPER-SPORT-KOSOVA-1.png",SUPER SPORT 7 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116336.ts
+#EXTINF:-1 tvg-id="315168" tvg-name="SUPER SPORT7 4K HEVC [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://103.176.90.118/picons/logos/logos/SUPER-SPORT-KOSOVA-1.png",SUPER SPORT7 4K HEVC [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/315168.ts
+#EXTINF:-1 tvg-id="TringSport1.al" tvg-name="TRING SPORT 1 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116210.png",TRING SPORT 1 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116210.ts
+#EXTINF:-1 tvg-id="TringSport1.al" tvg-name="TRING SPORT 1 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116211.png",TRING SPORT 1 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116211.ts
+#EXTINF:-1 tvg-id="TringSport2.al" tvg-name="TRING SPORT 2 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116212.png",TRING SPORT 2 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116212.ts
+#EXTINF:-1 tvg-id="TringSport2.al" tvg-name="TRING SPORT 2 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116213.png",TRING SPORT 2 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116213.ts
+#EXTINF:-1 tvg-id="TringSport3.al" tvg-name="TRING SPORT 3 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116214.png",TRING SPORT 3 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116214.ts
+#EXTINF:-1 tvg-id="TringSport3.al" tvg-name="TRING SPORT 3 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116215.png",TRING SPORT 3 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116215.ts
+#EXTINF:-1 tvg-id="TringSport4.al" tvg-name="TRING SPORT 4 4K [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116216.png",TRING SPORT 4 4K [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116216.ts
+#EXTINF:-1 tvg-id="TringSport4.al" tvg-name="TRING SPORT 4 HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116217.png",TRING SPORT 4 HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116217.ts
+#EXTINF:-1 tvg-id="TringSportNews.al" tvg-name="TRING SPORT NEWS [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116218.png",TRING SPORT NEWS [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116218.ts
+#EXTINF:-1 tvg-id="TringSportNews.al" tvg-name="TRING SPORT NEWS HD [ALB]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116219.png",TRING SPORT NEWS HD [ALB]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116219.ts
+#EXTINF:-1 tvg-id="116245" tvg-name="ART SPORT 1 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116245.png",ART SPORT 1 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116245.ts
+#EXTINF:-1 tvg-id="116244" tvg-name="ART SPORT 2 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116244.png",ART SPORT 2 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116244.ts
+#EXTINF:-1 tvg-id="116243" tvg-name="ART SPORT 3 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116243.png",ART SPORT 3 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116243.ts
+#EXTINF:-1 tvg-id="1033371" tvg-name="ART SPORT 4 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/1033371.png",ART SPORT 4 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/1033371.ts
+#EXTINF:-1 tvg-id="1033372" tvg-name="ART SPORT 5 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/1033372.png",ART SPORT 5 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/1033372.ts
+#EXTINF:-1 tvg-id="1033373" tvg-name="ART SPORT 6 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/1033373.png",ART SPORT 6 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/1033373.ts
+#EXTINF:-1 tvg-id="116238" tvg-name="FIGHT BOX HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116238.png",FIGHT BOX HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116238.ts
+#EXTINF:-1 tvg-id="116257" tvg-name="K SPORT 1 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116257.png",K SPORT 1 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116257.ts
+#EXTINF:-1 tvg-id="116258" tvg-name="K SPORT 2 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116258.png",K SPORT 2 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116258.ts
+#EXTINF:-1 tvg-id="116259" tvg-name="K SPORT 3 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116259.png",K SPORT 3 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116259.ts
+#EXTINF:-1 tvg-id="116260" tvg-name="K SPORT 4 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116260.png",K SPORT 4 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116260.ts
+#EXTINF:-1 tvg-id="116247" tvg-name="K SPORT 5 HD [KO]" group-title="ALBANIA | SPORTS" tvg-logo="http://picons.cmshulk.com/picons/116247.png",K SPORT 5 HD [KO]
+http://vpn.8kultradnscloud.ru:80/live/cem3b4h39g/p7h71fnff1/116247.ts
