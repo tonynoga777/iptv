@@ -1,11 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="2178079" tvg-name="ALB| BIG BROTHER VIP KOSOVA 1" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 1
+#EXTINF:-1 tvg-id="2200640" tvg-name="BIG BROTHER ALBANIA 1 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA1.png",BIG BROTHER ALBANIA 1 [ALB]
+http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200640.ts
+#EXTINF:-1 tvg-id="2200639" tvg-name="BIG BROTHER ALBANIA 2 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA2.png",BIG BROTHER ALBANIA 2 [ALB]
+http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200639.ts
+#EXTINF:-1 tvg-id="2200638" tvg-name="BIG BROTHER ALBANIA 1 (bk) [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA1.png",BIG BROTHER ALBANIA 1 (bk) [ALB]
+http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200638.ts
+#EXTINF:-1 tvg-id="2200637" tvg-name="BIG BROTHER ALBANIA 2 (bk) [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA2.png",BIG BROTHER ALBANIA 2 (bk) [ALB]
+http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200637.ts
+#EXTINF:-1 tvg-id="2178079" tvg-name="BIG BROTHER VIP KOSOVA 1 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 1 [ALB]
 http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178079.ts
-#EXTINF:-1 tvg-id="2178080" tvg-name="ALB| BIG BROTHER VIP KOSOVA 2" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 2
+#EXTINF:-1 tvg-id="2178080" tvg-name="BIG BROTHER VIP KOSOVA 2 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 2 [ALB]
 http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178080.ts
-#EXTINF:-1 tvg-id="2178081" tvg-name="ALB| BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 1 ⁽ᴮᴷ⁾
+#EXTINF:-1 tvg-id="2178081" tvg-name="BIG BROTHER VIP KOSOVA 1 BK [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 1 BK [ALB]
 http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178081.ts
-#EXTINF:-1 tvg-id="2178082" tvg-name="ALB| BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",ALB| BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾
+#EXTINF:-1 tvg-id="2178082" tvg-name="BIG BROTHER VIP KOSOVA 2 BK [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 2 BK [ALB]
 http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178082.ts
 #EXTINF:-1 tvg-id="TopChannel.al" tvg-name="TOP CHANNEL 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116369.png",TOP CHANNEL 4K [ALB]
 http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116369.ts
