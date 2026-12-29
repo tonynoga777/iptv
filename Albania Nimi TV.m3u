@@ -1,611 +1,167 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="2200640" tvg-name="BIG BROTHER ALBANIA 1 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA1.png",BIG BROTHER ALBANIA 1 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200640.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200640.ts
 #EXTINF:-1 tvg-id="2200639" tvg-name="BIG BROTHER ALBANIA 2 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA2.png",BIG BROTHER ALBANIA 2 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200639.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200639.ts
 #EXTINF:-1 tvg-id="2200638" tvg-name="BIG BROTHER ALBANIA 1 (bk) [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA1.png",BIG BROTHER ALBANIA 1 (bk) [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200638.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200638.ts
 #EXTINF:-1 tvg-id="2200637" tvg-name="BIG BROTHER ALBANIA 2 (bk) [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ALBANIA2.png",BIG BROTHER ALBANIA 2 (bk) [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200637.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2200637.ts
 #EXTINF:-1 tvg-id="2178079" tvg-name="BIG BROTHER VIP KOSOVA 1 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 1 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178079.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178079.ts
 #EXTINF:-1 tvg-id="2178080" tvg-name="BIG BROTHER VIP KOSOVA 2 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 2 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178080.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178080.ts
 #EXTINF:-1 tvg-id="2178081" tvg-name="BIG BROTHER VIP KOSOVA 1 BK [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 1 BK [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178081.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178081.ts
 #EXTINF:-1 tvg-id="2178082" tvg-name="BIG BROTHER VIP KOSOVA 2 BK [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",BIG BROTHER VIP KOSOVA 2 BK [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178082.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2178082.ts
 #EXTINF:-1 tvg-id="TopChannel.al" tvg-name="TOP CHANNEL 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116369.png",TOP CHANNEL 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116369.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116369.ts
 #EXTINF:-1 tvg-id="TopChannel.al" tvg-name="TOP CHANNEL HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116177.png",TOP CHANNEL HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116177.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116177.ts
 #EXTINF:-1 tvg-id="116048" tvg-name="KLAN NEWS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116048.png",KLAN NEWS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116048.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116048.ts
 #EXTINF:-1 tvg-id="KlanPlus.al" tvg-name="KLAN PLUS HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116107.png",KLAN PLUS HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116107.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116107.ts
 #EXTINF:-1 tvg-id="KlanPlus.al" tvg-name="KLAN PLUS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116106.png",KLAN PLUS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116106.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116106.ts
 #EXTINF:-1 tvg-id="116179" tvg-name="TOP NEWS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116179.png",TOP NEWS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116179.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116179.ts
 #EXTINF:-1 tvg-id="KlanTV.al" tvg-name="TV KLAN 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116370.png",TV KLAN 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116370.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116370.ts
 #EXTINF:-1 tvg-id="KlanTV.al" tvg-name="TV KLAN HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116108.png",TV KLAN HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116108.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116108.ts
 #EXTINF:-1 tvg-id="116295" tvg-name="A2 CNN [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116295.png",A2 CNN [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116295.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116295.ts
 #EXTINF:-1 tvg-id="853018" tvg-name="ABC NEWS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/abc.png",ABC NEWS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/853018.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/853018.ts
 #EXTINF:-1 tvg-id="116224" tvg-name="A MOL TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116224.png",A MOL TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116224.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116224.ts
 #EXTINF:-1 tvg-id="1082716" tvg-name="APOLLON TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/1082716.png",APOLLON TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1082716.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1082716.ts
 #EXTINF:-1 tvg-id="116301" tvg-name="ART PRINCE KIDS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116301.png",ART PRINCE KIDS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116301.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116301.ts
 #EXTINF:-1 tvg-id="116056" tvg-name="BABY TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116056.png",BABY TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116056.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116056.ts
 #EXTINF:-1 tvg-id="BangBang.al" tvg-name="BANG BANG [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116057.png",BANG BANG [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116057.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116057.ts
 #EXTINF:-1 tvg-id="1035714" tvg-name="BBF MUSIC [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/EUROPE/BBF-MUSIK.jpg",BBF MUSIC [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1035714.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1035714.ts
 #EXTINF:-1 tvg-id="206183" tvg-name="BLUE SKY TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/206183.png",BLUE SKY TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/206183.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/206183.ts
 #EXTINF:-1 tvg-id="116303" tvg-name="BOOMERANG [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116303.png",BOOMERANG [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116303.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116303.ts
 #EXTINF:-1 tvg-id="ClickTV.al" tvg-name="CLICK HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116236.png",CLICK HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116236.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116236.ts
 #EXTINF:-1 tvg-id="CufoTV.al" tvg-name="CUFO [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116060.png",CUFO [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116060.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116060.ts
 #EXTINF:-1 tvg-id="917711" tvg-name="DIGI GOLD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/917711.png",DIGI GOLD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917711.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917711.ts
 #EXTINF:-1 tvg-id="917712" tvg-name="DIGI GOLD 1 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/917712.png",DIGI GOLD 1 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917712.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917712.ts
 #EXTINF:-1 tvg-id="917713" tvg-name="DIGI GOLD 2 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/917713.png",DIGI GOLD 2 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917713.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917713.ts
 #EXTINF:-1 tvg-id="917714" tvg-name="DIGI GOLD 3 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/917714.png",DIGI GOLD 3 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917714.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917714.ts
 #EXTINF:-1 tvg-id="917715" tvg-name="DIGI GOLD 4 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/DIGI-GOLD-4.png",DIGI GOLD 4 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917715.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917715.ts
 #EXTINF:-1 tvg-id="941560" tvg-name="DISCOVERY+ 1 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941560.png",DISCOVERY+ 1 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941560.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941560.ts
 #EXTINF:-1 tvg-id="941559" tvg-name="DISCOVERY+ 2 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ 2 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941559.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941559.ts
 #EXTINF:-1 tvg-id="941558" tvg-name="DISCOVERY+ 3 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ 3 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941558.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941558.ts
 #EXTINF:-1 tvg-id="941557" tvg-name="DISCOVERY+ 4 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ 4 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941557.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941557.ts
 #EXTINF:-1 tvg-id="941556" tvg-name="DISCOVERY+ 5 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ 5 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941556.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941556.ts
 #EXTINF:-1 tvg-id="941555" tvg-name="DISCOVERY+ 6 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ 6 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941555.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941555.ts
 #EXTINF:-1 tvg-id="941554" tvg-name="DISCOVERY+ 7 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941554.png",DISCOVERY+ 7 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941554.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941554.ts
 #EXTINF:-1 tvg-id="941553" tvg-name="DISCOVERY+ 8 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ 8 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941553.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941553.ts
 #EXTINF:-1 tvg-id="941552" tvg-name="DISCOVERY+ 9 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ 9 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941552.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941552.ts
 #EXTINF:-1 tvg-id="941551" tvg-name="DISCOVERY+ 10 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941551.png",DISCOVERY+ 10 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941551.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941551.ts
 #EXTINF:-1 tvg-id="941550" tvg-name="DISCOVERY+ MAX 1 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941550.png",DISCOVERY+ MAX 1 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941550.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941550.ts
 #EXTINF:-1 tvg-id="941549" tvg-name="DISCOVERY+ MAX 2 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941549.png",DISCOVERY+ MAX 2 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941549.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941549.ts
 #EXTINF:-1 tvg-id="941548" tvg-name="DISCOVERY+ MAX 3 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941548.png",DISCOVERY+ MAX 3 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941548.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941548.ts
 #EXTINF:-1 tvg-id="941547" tvg-name="DISCOVERY+ MAX 4 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941547.png",DISCOVERY+ MAX 4 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941547.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941547.ts
 #EXTINF:-1 tvg-id="941546" tvg-name="DISCOVERY+ MAX 5 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/941546.png",DISCOVERY+ MAX 5 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941546.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941546.ts
 #EXTINF:-1 tvg-id="941545" tvg-name="DISCOVERY+ MAX 6 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="https://www.barriecreative.com/wp-content/uploads/2022/04/discovery-plus-logo.png",DISCOVERY+ MAX 6 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941545.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/941545.ts
 #EXTINF:-1 tvg-id="116062" tvg-name="DISCOVERY CHANNEL [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116062.png",DISCOVERY CHANNEL [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116062.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116062.ts
 #EXTINF:-1 tvg-id="116063" tvg-name="DISCOVERY SCIENCE [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116063.png",DISCOVERY SCIENCE [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116063.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116063.ts
 #EXTINF:-1 tvg-id="116064" tvg-name="DISCOVERY TURBO EXTRA [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116064.png",DISCOVERY TURBO EXTRA [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116064.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116064.ts
 #EXTINF:-1 tvg-id="469118" tvg-name="DIZI TDC [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/469118.png",DIZI TDC [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/469118.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/469118.ts
 #EXTINF:-1 tvg-id="469117" tvg-name="DIZI TDC 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/469117.png",DIZI TDC 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/469117.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/469117.ts
 #EXTINF:-1 tvg-id="116066" tvg-name="DRAGON BALL Z HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116066.png",DRAGON BALL Z HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116066.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116066.ts
 #EXTINF:-1 tvg-id="1035719" tvg-name="DRITA TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/1035719.png",DRITA TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1035719.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1035719.ts
 #EXTINF:-1 tvg-id="116075" tvg-name="DUCK TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116075.png",DUCK TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116075.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116075.ts
 #EXTINF:-1 tvg-id="294535" tvg-name="ELRODI TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/294535.png",ELRODI TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/294535.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/294535.ts
 #EXTINF:-1 tvg-id="116067" tvg-name="EURO FILM [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116067.png",EURO FILM [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116067.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116067.ts
 #EXTINF:-1 tvg-id="852327" tvg-name="EURONEWS ALBANIA [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/852327.png",EURONEWS ALBANIA [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/852327.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/852327.ts
 #EXTINF:-1 tvg-id="EXPHistori.al" tvg-name="EXPLORER HISTORI [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116072.png",EXPLORER HISTORI [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116072.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116072.ts
 #EXTINF:-1 tvg-id="EXPNatyra.al" tvg-name="EXPLORER NATYRA [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116073.png",EXPLORER NATYRA [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116073.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116073.ts
 #EXTINF:-1 tvg-id="EXPShkence.al" tvg-name="EXPLORER SHKENCE [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116074.png",EXPLORER SHKENCE [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116074.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116074.ts
 #EXTINF:-1 tvg-id="116207" tvg-name="FAX NEWS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116207.png",FAX NEWS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116207.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116207.ts
 #EXTINF:-1 tvg-id="FilmAksion.al" tvg-name="FILM AKSION [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116076.png",FILM AKSION [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116076.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116076.ts
 #EXTINF:-1 tvg-id="116077" tvg-name="FILM AUTOR [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116077.png",FILM AUTOR [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116077.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116077.ts
 #EXTINF:-1 tvg-id="FilmDrame.al" tvg-name="FILM DRAMË [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/FILM-DRAME.png",FILM DRAMË [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116078.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116078.ts
 #EXTINF:-1 tvg-id="116082" tvg-name="FILM FAMILY HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/FILM-FAMILY.png",FILM FAMILY HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116082.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116082.ts
 #EXTINF:-1 tvg-id="FilmNje.al" tvg-name="FILM GOLD 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116085.png",FILM GOLD 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116085.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116085.ts
 #EXTINF:-1 tvg-id="116086" tvg-name="FILM GOLD HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116086.png",FILM GOLD HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116086.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116086.ts
 #EXTINF:-1 tvg-id="116083" tvg-name="FILM HITS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116083.png",FILM HITS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116083.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116083.ts
 #EXTINF:-1 tvg-id="FilmKomedi.al" tvg-name="FILM KOMEDI [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116084.png",FILM KOMEDI [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116084.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116084.ts
 #EXTINF:-1 tvg-id="FilmDy.al" tvg-name="FILM MAX 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116079.png",FILM MAX 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116079.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116079.ts
 #EXTINF:-1 tvg-id="116089" tvg-name="FILM T HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116089.png",FILM T HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116089.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116089.ts
 #EXTINF:-1 tvg-id="FilmThriller.al" tvg-name="FILM THRILLER [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116090.png",FILM THRILLER [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116090.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116090.ts
 #EXTINF:-1 tvg-id="116357" tvg-name="FOLK PLUS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116357.png",FOLK PLUS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116357.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116357.ts
 #EXTINF:-1 tvg-id="116306" tvg-name="HISTORY CHANNEL [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116306.png",HISTORY CHANNEL [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116306.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116306.ts
 #EXTINF:-1 tvg-id="InTV.al" tvg-name="IN TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116096.png",IN TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116096.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116096.ts
 #EXTINF:-1 tvg-id="116065" tvg-name="INVESTIGATION DISCOVERY [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116065.png",INVESTIGATION DISCOVERY [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116065.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116065.ts
 #EXTINF:-1 tvg-id="116100" tvg-name="JUNIOR [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116100.png",JUNIOR [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116100.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116100.ts
 #EXTINF:-1 tvg-id="164354" tvg-name="KANAL D DRAMA [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/KANAL-D-DRAMA.jpeg",KANAL D DRAMA [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/164354.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/164354.ts
 #EXTINF:-1 tvg-id="1271767" tvg-name="KANAL D DRAMA FHD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/KANAL-D-DRAMA.jpeg",KANAL D DRAMA FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1271767.ts
+http://gr.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1271767.ts
 #EXTINF:-1 tvg-id="116101" tvg-name="KANALI 7 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116101.png",KANALI 7 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116101.ts
-#EXTINF:-1 tvg-id="Living.al" tvg-name="LIVING 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116111.png",LIVING 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116111.ts
-#EXTINF:-1 tvg-id="897321" tvg-name="MCN TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/897321.png",MCN TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/897321.ts
-#EXTINF:-1 tvg-id="1444821" tvg-name="CNTV 24 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/1444821.png",CNTV 24 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1444821.ts
-#EXTINF:-1 tvg-id="MyMusic.al" tvg-name="MY MUSIC HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/MY-MUSIC.png",MY MUSIC HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116264.ts
-#EXTINF:-1 tvg-id="NationalGeographic.al" tvg-name="NATIONAL GEOGRAPHIC [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/nationalgeographic.png",NATIONAL GEOGRAPHIC [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116113.ts
-#EXTINF:-1 tvg-id="116325" tvg-name="NATIONAL GEOGRAPHIC WILD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/nationalgeographicwild.png",NATIONAL GEOGRAPHIC WILD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116325.ts
-#EXTINF:-1 tvg-id="News24.al" tvg-name="NEWS 24 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116114.png",NEWS 24 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116114.ts
-#EXTINF:-1 tvg-id="OraNews.al" tvg-name="ORA NEWS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116116.png",ORA NEWS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116116.ts
-#EXTINF:-1 tvg-id="OraNews.al" tvg-name="ORA NEWS 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116326.png",ORA NEWS 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116326.ts
-#EXTINF:-1 tvg-id="116118" tvg-name="PJ MASKS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116118.png",PJ MASKS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116118.ts
-#EXTINF:-1 tvg-id="116119" tvg-name="REPORT TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116119.png",REPORT TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116119.ts
-#EXTINF:-1 tvg-id="RTSH1.al" tvg-name="RTSH 1 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116125.png",RTSH 1 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116125.ts
-#EXTINF:-1 tvg-id="116127" tvg-name="RTSH 2 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116127.png",RTSH 2 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116127.ts
-#EXTINF:-1 tvg-id="RTSH3.al" tvg-name="RTSH 3 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116129.png",RTSH 3 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116129.ts
-#EXTINF:-1 tvg-id="RTSH24.al" tvg-name="RTSH 24 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/1008369.png",RTSH 24 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1008369.ts
-#EXTINF:-1 tvg-id="RTSHFemije.al" tvg-name="RTSH FEMIJE [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116130.png",RTSH FEMIJE [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116130.ts
-#EXTINF:-1 tvg-id="RTSHKuvend.al" tvg-name="RTSH GJIROKASTRA [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116132.png",RTSH GJIROKASTRA [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116132.ts
-#EXTINF:-1 tvg-id="RTSHMuzike.al" tvg-name="RTSH MUZIKE [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116133.png",RTSH MUZIKE [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116133.ts
-#EXTINF:-1 tvg-id="RTSHPlus.al" tvg-name="RTSH PLUS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116134.png",RTSH PLUS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116134.ts
-#EXTINF:-1 tvg-id="RTSH1.al" tvg-name="RTSH SAT [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116126.png",RTSH SAT [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116126.ts
-#EXTINF:-1 tvg-id="RTSHShqip.al" tvg-name="RTSH SHQIP [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116135.png",RTSH SHQIP [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116135.ts
-#EXTINF:-1 tvg-id="RTSHSport.al" tvg-name="RTSH SPORT 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116136.png",RTSH SPORT 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116136.ts
-#EXTINF:-1 tvg-id="1082693" tvg-name="SCAN TV HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/1082693.png",SCAN TV HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1082693.ts
-#EXTINF:-1 tvg-id="116059" tvg-name="SKY KOMEDI HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116059.png",SKY KOMEDI HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116059.ts
-#EXTINF:-1 tvg-id="Sofia.al" tvg-name="SOFIA [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116173.png",SOFIA [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116173.ts
-#EXTINF:-1 tvg-id="116270" tvg-name="STAR PLUS SHKODËR HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116270.png",STAR PLUS SHKODËR HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116270.ts
-#EXTINF:-1 tvg-id="116360" tvg-name="SUPERSONIC TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116360.png",SUPERSONIC TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116360.ts
-#EXTINF:-1 tvg-id="920560" tvg-name="SYRI TELEVIZION [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/920560.png",SYRI TELEVIZION [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/920560.ts
-#EXTINF:-1 tvg-id="116272" tvg-name="TEMA TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116272.png",TEMA TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116272.ts
-#EXTINF:-1 tvg-id="TipTv.al" tvg-name="TIP TV [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116175.png",TIP TV [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116175.ts
-#EXTINF:-1 tvg-id="116162" tvg-name="TOM & JERRY [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116162.png",TOM & JERRY [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116162.ts
-#EXTINF:-1 tvg-id="116180" tvg-name="TRING 3+ [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116180.png",TRING 3+ [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116180.ts
-#EXTINF:-1 tvg-id="116181" tvg-name="TRING ACTION [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116181.png",TRING ACTION [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116181.ts
-#EXTINF:-1 tvg-id="860384" tvg-name="TRING CLASSIC HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/TRING-CLASSIC.jpeg",TRING CLASSIC HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/860384.ts
-#EXTINF:-1 tvg-id="116182" tvg-name="TRING COMEDY [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116182.png",TRING COMEDY [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116182.ts
-#EXTINF:-1 tvg-id="860385" tvg-name="TRING FAMILY HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/TRING-FAMILY.png",TRING FAMILY HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/860385.ts
-#EXTINF:-1 tvg-id="TringFantazi.al" tvg-name="TRING FANTASY [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116183.png",TRING FANTASY [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116183.ts
-#EXTINF:-1 tvg-id="T-Hist.al" tvg-name="TRING HISTORY [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116184.png",TRING HISTORY [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116184.ts
-#EXTINF:-1 tvg-id="TringKids.al" tvg-name="TRING KIDS [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116186.png",TRING KIDS [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116186.ts
-#EXTINF:-1 tvg-id="TringLife.al" tvg-name="TRING LIFE [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116187.png",TRING LIFE [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116187.ts
-#EXTINF:-1 tvg-id="917710" tvg-name="TRING NOVELAS HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/917710.png",TRING NOVELAS HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/917710.ts
-#EXTINF:-1 tvg-id="TringPlanet.al" tvg-name="TRING PLANET [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116188.png",TRING PLANET [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116188.ts
-#EXTINF:-1 tvg-id="116185" tvg-name="TRING SERIES HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116185.png",TRING SERIES HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116185.ts
-#EXTINF:-1 tvg-id="TringShqip.al" tvg-name="TRING SHQIP [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116189.png",TRING SHQIP [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116189.ts
-#EXTINF:-1 tvg-id="116190" tvg-name="TRING SMILE [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116190.png",TRING SMILE [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116190.ts
-#EXTINF:-1 tvg-id="TringSuper.al" tvg-name="TRING SUPER 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116191.png",TRING SUPER 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116191.ts
-#EXTINF:-1 tvg-id="TringTring.al" tvg-name="TRING TRING [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116192.png",TRING TRING [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116192.ts
-#EXTINF:-1 tvg-id="1463914" tvg-name="TRING TURKISH STORIES 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://103.176.90.118/picons/logos/EUROPE/TRING-TURKISH-STORIES.png",TRING TURKISH STORIES 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1463914.ts
-#EXTINF:-1 tvg-id="TringWorld.al" tvg-name="TRING WORLD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116193.png",TRING WORLD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116193.ts
-#EXTINF:-1 tvg-id="116231" tvg-name="TV KOPLIKU HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116231.png",TV KOPLIKU HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116231.ts
-#EXTINF:-1 tvg-id="116225" tvg-name="TV ZJARR [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116225.png",TV ZJARR [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116225.ts
-#EXTINF:-1 tvg-id="VizionPlus.al" tvg-name="VIZION PLUS 4K [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116208.png",VIZION PLUS 4K [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116208.ts
-#EXTINF:-1 tvg-id="116209" tvg-name="VIZION PLUS HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116209.png",VIZION PLUS HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116209.ts
-#EXTINF:-1 tvg-id="116235" tvg-name="BESA TV [KO]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116235.png",BESA TV [KO]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116235.ts
-#EXTINF:-1 tvg-id="116266" tvg-name="KANAL 10 [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116266.png",KANAL 10 [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116266.ts
-#EXTINF:-1 tvg-id="1501620" tvg-name="O SA MIRE [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/1501620.png",O SA MIRE [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1501620.ts
-#EXTINF:-1 tvg-id="116367" tvg-name="RTK 3 HD [ALB]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116367.png",RTK 3 HD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116367.ts
-#EXTINF:-1 tvg-id="116268" tvg-name="RTV PENDIMI HD [KO]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116268.png",RTV PENDIMI HD [KO]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116268.ts
-#EXTINF:-1 tvg-id="116228" tvg-name="ZICO TV [KO]" group-title="ALBANIA | SHQIPËRIA" tvg-logo="http://picons.cmshulk.com/picons/116228.png",ZICO TV [KO]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/116228.ts
-#EXTINF:-1 tvg-id="2180604" tvg-name="SAT| BBVK 1 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",SAT| BBVK 1 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180604.ts
-#EXTINF:-1 tvg-id="2180603" tvg-name="SAT| BBVK 2 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",SAT| BBVK 2 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180603.ts
-#EXTINF:-1 tvg-id="2180602" tvg-name="SAT| BBVK 2 Fᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",SAT| BBVK 2 Fᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180602.ts
-#EXTINF:-1 tvg-id="2180601" tvg-name="SAT| BBVK 1 Fᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BIGBROTHERVIPKOSOVA.png",SAT| BBVK 1 Fᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180601.ts
-#EXTINF:-1 tvg-id="2180600" tvg-name="SAT| RTSH 1 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSH1.png",SAT| RTSH 1 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180600.ts
-#EXTINF:-1 tvg-id="2180599" tvg-name="SAT| RTSH 2 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSH2.png",SAT| RTSH 2 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180599.ts
-#EXTINF:-1 tvg-id="2180598" tvg-name="SAT| KLAN ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/KLAN.png",SAT| KLAN ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180598.ts
-#EXTINF:-1 tvg-id="2180597" tvg-name="SAT| TOP CHANNEL ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TOPCHANNEL.png",SAT| TOP CHANNEL ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180597.ts
-#EXTINF:-1 tvg-id="2180596" tvg-name="SAT| KLAN PLUS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/KLANPLUS.png",SAT| KLAN PLUS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180596.ts
-#EXTINF:-1 tvg-id="2180595" tvg-name="SAT| NEWS 24 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/NEWS24.png",SAT| NEWS 24 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180595.ts
-#EXTINF:-1 tvg-id="2180594" tvg-name="SAT| ABC NEWS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ABCNEWS.png",SAT| ABC NEWS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180594.ts
-#EXTINF:-1 tvg-id="2180593" tvg-name="SAT| MCN TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/MCN.png",SAT| MCN TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180593.ts
-#EXTINF:-1 tvg-id="2180592" tvg-name="SAT| SYRI TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/SYRI.png",SAT| SYRI TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180592.ts
-#EXTINF:-1 tvg-id="2180591" tvg-name="SAT| REPORT TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/REPORT.png",SAT| REPORT TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180591.ts
-#EXTINF:-1 tvg-id="2180590" tvg-name="SAT| TOP NEWS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TOPNEWS.png",SAT| TOP NEWS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180590.ts
-#EXTINF:-1 tvg-id="2180589" tvg-name="SAT| EURONEWS ALBANIA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/EURONEWSALBANIA.png",SAT| EURONEWS ALBANIA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180589.ts
-#EXTINF:-1 tvg-id="2180588" tvg-name="SAT| KLAN NEWS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/KLANNEWS.png",SAT| KLAN NEWS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180588.ts
-#EXTINF:-1 tvg-id="2180587" tvg-name="SAT| A2 CNN ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/A2CNN.png",SAT| A2 CNN ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180587.ts
-#EXTINF:-1 tvg-id="2180586" tvg-name="SAT| FAX NEWS" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FAXNEWS.png",SAT| FAX NEWS
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180586.ts
-#EXTINF:-1 tvg-id="2180585" tvg-name="SAT| ORA NEWS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ORANEWS.png",SAT| ORA NEWS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180585.ts
-#EXTINF:-1 tvg-id="2180584" tvg-name="SAT| RTV ORA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ORANEWS.png",SAT| RTV ORA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180584.ts
-#EXTINF:-1 tvg-id="2180583" tvg-name="SAT| SCAN ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/SCAN.png",SAT| SCAN ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180583.ts
-#EXTINF:-1 tvg-id="2180582" tvg-name="SAT| CNA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/CNA.png",SAT| CNA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180582.ts
-#EXTINF:-1 tvg-id="2180581" tvg-name="SAT| RTSH 24 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSH24.png",SAT| RTSH 24 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180581.ts
-#EXTINF:-1 tvg-id="2180580" tvg-name="SAT| KANALI 7 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/KANALI7.png",SAT| KANALI 7 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180580.ts
-#EXTINF:-1 tvg-id="2180579" tvg-name="SAT| RTSH KUVEND ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHKUVEND.png",SAT| RTSH KUVEND ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180579.ts
-#EXTINF:-1 tvg-id="2180578" tvg-name="SAT| PREMIUM CHANNEL ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/PREMIUMCHANNEL.png",SAT| PREMIUM CHANNEL ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180578.ts
-#EXTINF:-1 tvg-id="2180577" tvg-name="SAT| RTSH KORCA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHKORCA.png",SAT| RTSH KORCA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180577.ts
-#EXTINF:-1 tvg-id="2180576" tvg-name="SAT| RTSH GJIROKASTRA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHGJIROKASTRA.png",SAT| RTSH GJIROKASTRA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180576.ts
-#EXTINF:-1 tvg-id="2180575" tvg-name="SAT| RTSH SHKODRA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHSHKODRA.png",SAT| RTSH SHKODRA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180575.ts
-#EXTINF:-1 tvg-id="2180574" tvg-name="SAT| RTSH KUKESI ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHKUKESI.png",SAT| RTSH KUKESI ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180574.ts
-#EXTINF:-1 tvg-id="2180573" tvg-name="SAT| SHIJAK TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/SHIJAK.png",SAT| SHIJAK TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180573.ts
-#EXTINF:-1 tvg-id="2180572" tvg-name="SAT| TV KUKESI ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TVKUKESI.png",SAT| TV KUKESI ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180572.ts
-#EXTINF:-1 tvg-id="2180571" tvg-name="SAT| GOLD ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/GOLD.png",SAT| GOLD ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180571.ts
-#EXTINF:-1 tvg-id="2180570" tvg-name="SAT| MAX ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/MAX.png",SAT| MAX ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180570.ts
-#EXTINF:-1 tvg-id="2180569" tvg-name="SAT| 20 DIGITALB ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/20DIGITALB.png",SAT| 20 DIGITALB ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180569.ts
-#EXTINF:-1 tvg-id="2180568" tvg-name="SAT| EUROFILM ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/EUROFILM.png",SAT| EUROFILM ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180568.ts
-#EXTINF:-1 tvg-id="2180567" tvg-name="SAT| FILM AUTOR ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FILMAUTOR.png",SAT| FILM AUTOR ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180567.ts
-#EXTINF:-1 tvg-id="2180566" tvg-name="SAT| FILM HITS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FILMHITS.png",SAT| FILM HITS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180566.ts
-#EXTINF:-1 tvg-id="2180565" tvg-name="SAT| FILM THRILLER ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FILMTHRILLER.png",SAT| FILM THRILLER ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180565.ts
-#EXTINF:-1 tvg-id="2180564" tvg-name="SAT| FILM DRAME ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FILMDRAME.png",SAT| FILM DRAME ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180564.ts
-#EXTINF:-1 tvg-id="2180563" tvg-name="SAT| FILM AKSION ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FILMAKSION.png",SAT| FILM AKSION ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180563.ts
-#EXTINF:-1 tvg-id="2180562" tvg-name="SAT| FILM KOMEDI ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FILMKOMEDI.png",SAT| FILM KOMEDI ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180562.ts
-#EXTINF:-1 tvg-id="2180561" tvg-name="SAT| TRING FAMILY ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGFAMILY.png",SAT| TRING FAMILY ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180561.ts
-#EXTINF:-1 tvg-id="2180560" tvg-name="SAT| TRING SUPER ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGSUPER.png",SAT| TRING SUPER ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180560.ts
-#EXTINF:-1 tvg-id="2180559" tvg-name="SAT| TRING ACTION ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGACTION.png",SAT| TRING ACTION ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180559.ts
-#EXTINF:-1 tvg-id="2180558" tvg-name="SAT| TRING LIFE ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGLIFE.png",SAT| TRING LIFE ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180558.ts
-#EXTINF:-1 tvg-id="2180557" tvg-name="SAT| TRING COMEDY ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGCOMEDY.png",SAT| TRING COMEDY ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180557.ts
-#EXTINF:-1 tvg-id="2180556" tvg-name="SAT| TRING FANTASY ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGFANTASY.png",SAT| TRING FANTASY ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180556.ts
-#EXTINF:-1 tvg-id="2180555" tvg-name="SAT| TRING COLLECTION ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGCOLLECTION.png",SAT| TRING COLLECTION ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180555.ts
-#EXTINF:-1 tvg-id="2180554" tvg-name="SAT| TRING CLASSIC ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGCLASSIC.png",SAT| TRING CLASSIC ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180554.ts
-#EXTINF:-1 tvg-id="2180553" tvg-name="SAT| TIBO ACTION ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TIBO.png",SAT| TIBO ACTION ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180553.ts
-#EXTINF:-1 tvg-id="2180552" tvg-name="SAT| TIBO COMEDY ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TIBO.png",SAT| TIBO COMEDY ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180552.ts
-#EXTINF:-1 tvg-id="2180551" tvg-name="SAT| TIBO DRAMA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TIBO.png",SAT| TIBO DRAMA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180551.ts
-#EXTINF:-1 tvg-id="2180550" tvg-name="SAT| TIBO THRILER ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TIBO.png",SAT| TIBO THRILER ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180550.ts
-#EXTINF:-1 tvg-id="2180549" tvg-name="SAT| Star Movies ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/StarMovies.png",SAT| Star Movies ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180549.ts
-#EXTINF:-1 tvg-id="2180548" tvg-name="SAT| RTSH Film ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHFilm.png",SAT| RTSH Film ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180548.ts
-#EXTINF:-1 tvg-id="2180547" tvg-name="SAT| RTSH SHQIP ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHSHQIP.png",SAT| RTSH SHQIP ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180547.ts
-#EXTINF:-1 tvg-id="2180546" tvg-name="SAT| T ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TTV.png",SAT| T ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180546.ts
-#EXTINF:-1 tvg-id="2180545" tvg-name="SAT| TRING SHQIP ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGSHQIP.png",SAT| TRING SHQIP ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180545.ts
-#EXTINF:-1 tvg-id="2180544" tvg-name="SAT| TRING ORIGINAL ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGORIGINAL.png",SAT| TRING ORIGINAL ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180544.ts
-#EXTINF:-1 tvg-id="2180543" tvg-name="SAT| LIVING ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/LIVING.png",SAT| LIVING ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180543.ts
-#EXTINF:-1 tvg-id="2180542" tvg-name="SAT| 24 KITCHEN ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/24KITCHEN.png",SAT| 24 KITCHEN ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180542.ts
-#EXTINF:-1 tvg-id="2180541" tvg-name="SAT| SMILE ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/SMILE.png",SAT| SMILE ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180541.ts
-#EXTINF:-1 tvg-id="2180540" tvg-name="SAT| STINET ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/STINET.png",SAT| STINET ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180540.ts
-#EXTINF:-1 tvg-id="2180539" tvg-name="SAT| TRING SERIES ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGSERIES.png",SAT| TRING SERIES ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180539.ts
-#EXTINF:-1 tvg-id="2180538" tvg-name="SAT| 3 PLUS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/3PLUS.png",SAT| 3 PLUS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180538.ts
-#EXTINF:-1 tvg-id="2180537" tvg-name="SAT| KANAL D DRAMA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/KANALDDRAMA.png",SAT| KANAL D DRAMA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180537.ts
-#EXTINF:-1 tvg-id="2180536" tvg-name="SAT| TURKISH STORIES ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TURKISHSTORIES.png",SAT| TURKISH STORIES ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180536.ts
-#EXTINF:-1 tvg-id="2180535" tvg-name="SAT| TRING NOVELAS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGNOVELAS.png",SAT| TRING NOVELAS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180535.ts
-#EXTINF:-1 tvg-id="2180534" tvg-name="SAT| RTSH PLUS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHPLUS.png",SAT| RTSH PLUS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180534.ts
-#EXTINF:-1 tvg-id="2180533" tvg-name="SAT| TDC ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TDC.png",SAT| TDC ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180533.ts
-#EXTINF:-1 tvg-id="2180532" tvg-name="SAT| MUSE ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/MUSE.png",SAT| MUSE ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180532.ts
-#EXTINF:-1 tvg-id="2180531" tvg-name="SAT| EXPLORER SHKENCE ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/EXPLORERSHKENCE.png",SAT| EXPLORER SHKENCE ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180531.ts
-#EXTINF:-1 tvg-id="2180530" tvg-name="SAT| EXPLORER HISTORI ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/EXPLORERHISTORI.png",SAT| EXPLORER HISTORI ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180530.ts
-#EXTINF:-1 tvg-id="2180529" tvg-name="SAT| EXPLORER NATYRA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/EXPLORERNATYRA.png",SAT| EXPLORER NATYRA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180529.ts
-#EXTINF:-1 tvg-id="2180528" tvg-name="SAT| TRING WORLD ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGWORLD.png",SAT| TRING WORLD ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180528.ts
-#EXTINF:-1 tvg-id="2180527" tvg-name="SAT| TRING HISTORI ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGHISTORI.png",SAT| TRING HISTORI ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180527.ts
-#EXTINF:-1 tvg-id="2180526" tvg-name="SAT| TRING PLANET ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGPLANET.png",SAT| TRING PLANET ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180526.ts
-#EXTINF:-1 tvg-id="2180525" tvg-name="SAT| NAT GEO WILD ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/NATGEOWILD.png",SAT| NAT GEO WILD ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180525.ts
-#EXTINF:-1 tvg-id="2180524" tvg-name="SAT| DOCUBOX ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/DOCUBOX.png",SAT| DOCUBOX ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180524.ts
-#EXTINF:-1 tvg-id="2180523" tvg-name="SAT| NAT GEO ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/NATGEO.png",SAT| NAT GEO ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180523.ts
-#EXTINF:-1 tvg-id="2180522" tvg-name="SAT| ART GURMANIA ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ART.png",SAT| ART GURMANIA ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180522.ts
-#EXTINF:-1 tvg-id="2180521" tvg-name="SAT| ART EPISODE ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ART.png",SAT| ART EPISODE ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180521.ts
-#EXTINF:-1 tvg-id="2180520" tvg-name="SAT| ART DOKU 1 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ARTDOKU1.png",SAT| ART DOKU 1 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180520.ts
-#EXTINF:-1 tvg-id="2180519" tvg-name="SAT| ART DOKU 2 ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ARTDOKU2.png",SAT| ART DOKU 2 ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180519.ts
-#EXTINF:-1 tvg-id="2180518" tvg-name="SAT| MY MUSIC ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/MYMUSIC.png",SAT| MY MUSIC ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180518.ts
-#EXTINF:-1 tvg-id="2180517" tvg-name="SAT| BBF ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BBF.png",SAT| BBF ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180517.ts
-#EXTINF:-1 tvg-id="2180516" tvg-name="SAT| CLICK TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/CLICK.png",SAT| CLICK TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180516.ts
-#EXTINF:-1 tvg-id="2180515" tvg-name="SAT| KLAN MUSIC ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/KLANMUSIC.png",SAT| KLAN MUSIC ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180515.ts
-#EXTINF:-1 tvg-id="2180514" tvg-name="SAT| IN TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/INTV.png",SAT| IN TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180514.ts
-#EXTINF:-1 tvg-id="2180513" tvg-name="SAT| RTSH MUZIKE ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/RTSHMUZIKE.png",SAT| RTSH MUZIKE ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180513.ts
-#EXTINF:-1 tvg-id="2180512" tvg-name="SAT| MELODY TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/MELODY.png",SAT| MELODY TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180512.ts
-#EXTINF:-1 tvg-id="2180511" tvg-name="SAT| FOLK + ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/FOLKPLUS.png",SAT| FOLK + ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180511.ts
-#EXTINF:-1 tvg-id="2180510" tvg-name="SAT| ELRODI TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/ELRODI.png",SAT| ELRODI TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180510.ts
-#EXTINF:-1 tvg-id="2180509" tvg-name="SAT| BANG BANG ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BANGBANG.png",SAT| BANG BANG ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180509.ts
-#EXTINF:-1 tvg-id="2180508" tvg-name="SAT| CUFO ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/CUFO.png",SAT| CUFO ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180508.ts
-#EXTINF:-1 tvg-id="2180507" tvg-name="SAT| JUNIOR TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/JUNIOR.png",SAT| JUNIOR TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180507.ts
-#EXTINF:-1 tvg-id="2180506" tvg-name="SAT| TRING TRING ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TRINGTRING.png",SAT| TRING TRING ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180506.ts
-#EXTINF:-1 tvg-id="2180505" tvg-name="SAT| KIDS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/KIDS.png",SAT| KIDS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180505.ts
-#EXTINF:-1 tvg-id="2180504" tvg-name="SAT| TIP TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/TIP.png",SAT| TIP TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180504.ts
-#EXTINF:-1 tvg-id="2180503" tvg-name="SAT| BUBBLE TV ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/BUBBLE.png",SAT| BUBBLE TV ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180503.ts
-#EXTINF:-1 tvg-id="2180502" tvg-name="SAT| VIZION PLUS ᴿᴬᵂ" group-title="ALBANIA NIMI TV SPORT VIP" tvg-logo="http://103.176.90.154/picons/logos/ALBANIA/VIZIONPLUS.png",SAT| VIZION PLUS ᴿᴬᵂ
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/2180502.ts
-#EXTINF:-1 tvg-id="1539563" tvg-name="24/7 BARBARIANS FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539563.png",24/7 BARBARIANS FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539563.ts
-#EXTINF:-1 tvg-id="1539565" tvg-name="24/7 DARK FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539565.png",24/7 DARK FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539565.ts
-#EXTINF:-1 tvg-id="1539564" tvg-name="24/7 FRONTIER FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539564.png",24/7 FRONTIER FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539564.ts
-#EXTINF:-1 tvg-id="1539566" tvg-name="24/7 GAME OF THRONES FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 GAME OF THRONES FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539566.ts
-#EXTINF:-1 tvg-id="1539567" tvg-name="24/7 GANGS OF LONDON FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 GANGS OF LONDON FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539567.ts
-#EXTINF:-1 tvg-id="1539568" tvg-name="24/7 GODFATHER OF HARLEM FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 GODFATHER OF HARLEM FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539568.ts
-#EXTINF:-1 tvg-id="1539571" tvg-name="24/7 MONEY HEIST FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 MONEY HEIST FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539571.ts
-#EXTINF:-1 tvg-id="1539572" tvg-name="24/7 NARCOS MEXICO FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 NARCOS MEXICO FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539572.ts
-#EXTINF:-1 tvg-id="1539573" tvg-name="24/7 OZARK FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539573.png",24/7 OZARK FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539573.ts
-#EXTINF:-1 tvg-id="1539574" tvg-name="24/7 QUEEN OF THE SOUTH FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 QUEEN OF THE SOUTH FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539574.ts
-#EXTINF:-1 tvg-id="1539575" tvg-name="24/7 SEE FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539575.png",24/7 SEE FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539575.ts
-#EXTINF:-1 tvg-id="1539576" tvg-name="24/7 SONS OF ANARCHY FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 SONS OF ANARCHY FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539576.ts
-#EXTINF:-1 tvg-id="1539577" tvg-name="24/7 SUBURRA FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 SUBURRA FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539577.ts
-#EXTINF:-1 tvg-id="1539578" tvg-name="24/7 TEHRAN FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539578.png",24/7 TEHRAN FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539578.ts
-#EXTINF:-1 tvg-id="1539579" tvg-name="24/7 THE PROTECTOR FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 THE PROTECTOR FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539579.ts
-#EXTINF:-1 tvg-id="1539580" tvg-name="24/7 TOP BOY FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539580.png",24/7 TOP BOY FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539580.ts
-#EXTINF:-1 tvg-id="1539581" tvg-name="24/7 VIKINGS FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 VIKINGS FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539581.ts
-#EXTINF:-1 tvg-id="1539582" tvg-name="24/7 WARRIOS FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",24/7 WARRIOS FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539582.ts
-#EXTINF:-1 tvg-id="1539531" tvg-name="ALBANIA DISNY FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539531.png",ALBANIA DISNY FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539531.ts
-#EXTINF:-1 tvg-id="1539534" tvg-name="ALBANIA PRIME FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539534.png",ALBANIA PRIME FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539534.ts
-#EXTINF:-1 tvg-id="1539583" tvg-name="DIGI MOVIES 1 FHD FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539583.png",DIGI MOVIES 1 FHD FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539583.ts
-#EXTINF:-1 tvg-id="1539584" tvg-name="DIGI MOVIES 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539584.png",DIGI MOVIES 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539584.ts
-#EXTINF:-1 tvg-id="1539585" tvg-name="DIGI MOVIES 3 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/DIGI-MOVIES.png",DIGI MOVIES 3 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539585.ts
-#EXTINF:-1 tvg-id="1539586" tvg-name="DIGI MOVIES 4 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/DIGI-MOVIES.png",DIGI MOVIES 4 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539586.ts
-#EXTINF:-1 tvg-id="1539587" tvg-name="DIGI MOVIES 5 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/DIGI-MOVIES.png",DIGI MOVIES 5 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539587.ts
-#EXTINF:-1 tvg-id="1539588" tvg-name="DIGI MOVIES 6 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/DIGI-MOVIES.png",DIGI MOVIES 6 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539588.ts
-#EXTINF:-1 tvg-id="1539589" tvg-name="DIGI MOVIES 7 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/DIGI-MOVIES.png",DIGI MOVIES 7 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539589.ts
-#EXTINF:-1 tvg-id="1539590" tvg-name="DIGI MOVIES 8 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/DIGI-MOVIES.png",DIGI MOVIES 8 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539590.ts
-#EXTINF:-1 tvg-id="1539569" tvg-name="HOUSE OF_THE DRAGON FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539569.png",HOUSE OF_THE DRAGON FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539569.ts
-#EXTINF:-1 tvg-id="1539570" tvg-name="LUCIFER FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/24-7.png",LUCIFER FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539570.ts
-#EXTINF:-1 tvg-id="1539535" tvg-name="NETFLEX ROMANCE FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/netflix.png",NETFLEX ROMANCE FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539535.ts
-#EXTINF:-1 tvg-id="1539532" tvg-name="NETFLIX ACTION FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/netflix.png",NETFLIX ACTION FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539532.ts
-#EXTINF:-1 tvg-id="1539533" tvg-name="NETFLIX COMEDY FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/netflix.png",NETFLIX COMEDY FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539533.ts
-#EXTINF:-1 tvg-id="1539536" tvg-name="NETFLIX THRILLER FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/netflix.png",NETFLIX THRILLER FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539536.ts
-#EXTINF:-1 tvg-id="1539537" tvg-name="PLAYME ACTION 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539537.png",PLAYME ACTION 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539537.ts
-#EXTINF:-1 tvg-id="1539538" tvg-name="PLAYME ACTION 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539538.png",PLAYME ACTION 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539538.ts
-#EXTINF:-1 tvg-id="1539539" tvg-name="PLAYME ACTION 3 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539539.png",PLAYME ACTION 3 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539539.ts
-#EXTINF:-1 tvg-id="1539540" tvg-name="PLAYME ACTION 4 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539540.png",PLAYME ACTION 4 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539540.ts
-#EXTINF:-1 tvg-id="1539541" tvg-name="PLAYME COMEDY 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539541.png",PLAYME COMEDY 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539541.ts
-#EXTINF:-1 tvg-id="1539542" tvg-name="PLAYME COMEDY 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539542.png",PLAYME COMEDY 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539542.ts
-#EXTINF:-1 tvg-id="1539543" tvg-name="PLAYME COMEDY 3 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/PLAYME.png",PLAYME COMEDY 3 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539543.ts
-#EXTINF:-1 tvg-id="1539544" tvg-name="PLAYME DOCUMENTAIR 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539544.png",PLAYME DOCUMENTAIR 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539544.ts
-#EXTINF:-1 tvg-id="1539545" tvg-name="PLAYME DOCUMENTAIR 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539545.png",PLAYME DOCUMENTAIR 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539545.ts
-#EXTINF:-1 tvg-id="1539546" tvg-name="PLAYME DRAMA 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/PLAYME.png",PLAYME DRAMA 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539546.ts
-#EXTINF:-1 tvg-id="1539547" tvg-name="PLAYME DRAMA 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/PLAYME.png",PLAYME DRAMA 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539547.ts
-#EXTINF:-1 tvg-id="1539548" tvg-name="PLAYME DRAMA 3 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/PLAYME.png",PLAYME DRAMA 3 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539548.ts
-#EXTINF:-1 tvg-id="1539549" tvg-name="PLAYME HORROR 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539549.png",PLAYME HORROR 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539549.ts
-#EXTINF:-1 tvg-id="1539550" tvg-name="PLAYME HORROR 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539550.png",PLAYME HORROR 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539550.ts
-#EXTINF:-1 tvg-id="1539551" tvg-name="PLAYME HORROR 3 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539551.png",PLAYME HORROR 3 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539551.ts
-#EXTINF:-1 tvg-id="1539552" tvg-name="PLAYME KIDS 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539552.png",PLAYME KIDS 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539552.ts
-#EXTINF:-1 tvg-id="1539553" tvg-name="PLAYME KIDS 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539553.png",PLAYME KIDS 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539553.ts
-#EXTINF:-1 tvg-id="1539554" tvg-name="PLAYME KIDS 3 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539554.png",PLAYME KIDS 3 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539554.ts
-#EXTINF:-1 tvg-id="1539555" tvg-name="PLAYME KIDS 4 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539555.png",PLAYME KIDS 4 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539555.ts
-#EXTINF:-1 tvg-id="1539556" tvg-name="PLAYME ROMANCE 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539556.png",PLAYME ROMANCE 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539556.ts
-#EXTINF:-1 tvg-id="1539557" tvg-name="PLAYME ROMANCE 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539557.png",PLAYME ROMANCE 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539557.ts
-#EXTINF:-1 tvg-id="1539558" tvg-name="PLAYME SCIENCE FICTION 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539558.png",PLAYME SCIENCE FICTION 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539558.ts
-#EXTINF:-1 tvg-id="1539559" tvg-name="PLAYME SCIENCE FICTION 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/PLAYME.png",PLAYME SCIENCE FICTION 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539559.ts
-#EXTINF:-1 tvg-id="1539560" tvg-name="PLAYME THRILLER 1 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://picons.cmshulk.com/picons/1539560.png",PLAYME THRILLER 1 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539560.ts
-#EXTINF:-1 tvg-id="1539561" tvg-name="PLAYME THRILLER 2 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/PLAYME.png",PLAYME THRILLER 2 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539561.ts
-#EXTINF:-1 tvg-id="1539562" tvg-name="PLAYME THRILLER 3 FHD [ALB]" group-title="ALBANIA | 24/7" tvg-logo="http://103.176.90.118/picons/logos/logos/PLAYME.png",PLAYME THRILLER 3 FHD [ALB]
-http://vpn.ultrahrshau.top:80/live/ma848fyxyq/kkhyntctrw/1539562.ts
+http://gr.ultrahrshau.top:8
